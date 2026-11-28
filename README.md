@@ -1,3 +1,5 @@
+<p align="center"><strong>English</strong> · <a href="./README.es.md">Español</a></p>
+
 <h1 align="center">Hi, I'm Juan Ignacio Galzerano 👋</h1>
 
 <p align="center">
@@ -24,7 +26,7 @@
 **Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,js,c,cpp,haskell&amp;theme=dark" height="48" alt="Python, JavaScript, C, C++, and Haskell"/>
+  <img src="https://skillicons.dev/icons?i=py,js,c,cpp,haskell&amp;theme=dark" height="48" alt="Python, JavaScript, C, C++, Haskell"/>
   <img src="https://api.iconify.design/vscode-icons/file-type-prolog.svg" width="48" height="48" alt="Prolog" title="Prolog"/>
 </p>
 
@@ -39,25 +41,22 @@
 **Frontend**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react&amp;theme=dark" height="48" alt="React" title="React"/>
+  <img src="https://skillicons.dev/icons?i=react&amp;theme=dark" height="48" alt="React"/>
 </p>
 
 **Tools &amp; Platforms**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,docker,gcp&amp;theme=dark" height="48" alt="Git, GitHub, Linux, Docker, and Google Cloud"/>
+  <img src="https://skillicons.dev/icons?i=git,github,linux,docker,gcp&amp;theme=dark" height="48" alt="Git, GitHub, Linux, Docker, Google Cloud"/>
 </p>
 
 ---
 
 ### 🌐 Where to Find Me
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/juan-ignacio-galzerano/"><img src="https://skillicons.dev/icons?i=linkedin&amp;theme=dark" width="44" height="44" alt="LinkedIn"/></a>&nbsp;&nbsp;
-  <a href="mailto:galzeranojuan@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&amp;theme=dark" width="44" height="44" alt="Email"/></a>&nbsp;&nbsp;
-  <a href="https://github.com/JuanGalzerano"><img src="https://skillicons.dev/icons?i=github&amp;theme=dark" width="44" height="44" alt="GitHub"/></a>
-</p>
+<p align="center"><a href="https://www.linkedin.com/in/juan-ignacio-galzerano/"><img src="https://skillicons.dev/icons?i=linkedin&amp;theme=dark" width="44" height="44" alt="LinkedIn"/></a>&nbsp;&nbsp;<a href="mailto:galzeranojuan@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&amp;theme=dark" width="44" height="44" alt="Email"/></a>&nbsp;&nbsp;<a href="https://github.com/JuanGalzerano"><img src="https://skillicons.dev/icons?i=github&amp;theme=dark" width="44" height="44" alt="GitHub"/></a></p>
 
 ---
 
 <p align="center"><em>“Continuous improvement is better than postponed perfection.”</em></p>
+
