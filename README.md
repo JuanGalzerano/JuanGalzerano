@@ -1,47 +1,63 @@
-<h1 align="center">¡Hola! Soy Juan Ignacio Galzerano 👋</h1>
+<h1 align="center">Hi, I'm Juan Ignacio Galzerano 👋</h1>
 
 <p align="center">
-  <em>Estudiante de Ingeniería en Sistemas de Información — UTN, Buenos Aires 🇦🇷</em>
+  <b>Information Systems Engineering Student at UTN</b> · Buenos Aires, Argentina 🇦🇷<br/>
+  <em>Operations Workforce Intern at PedidosYa</em>
 </p>
 
 ---
 
-### 🚀 Sobre mí
+### 🚀 About Me
 
-- 🎓 Cursando **Ingeniería en Sistemas de Información** en la Universidad Tecnológica Nacional (UTN), Buenos Aires, con **20 materias aprobadas**.
-- 💼 Actualmente soy **Operations Workforce Intern en PedidosYa**. Analizo KPIs de staffing y uso pronósticos existentes para definir requerimientos de dotación. También trabajo con **BigQuery** e integración de datos, y desarrollo tableros **BI** con **JavaScript**.
-- 🔎 Experiencia previa como **UX Researcher** en Data Factory, analizando la interacción de usuarios y documentando mejoras de producto.
-- 🌐 Me interesan la **ingeniería de datos**, el desarrollo web y la programación orientada a objetos. Me gusta entender cómo funciona un proceso y buscar formas de mejorarlo y estandarizarlo.
-- 🛠️ Entre mis habilidades técnicas están el **análisis de requerimientos**, la **definición de casos de uso**, la **documentación técnica** y el **mapeo de procesos**.
-- 🧠 Siempre aprendiendo algo nuevo. Actualmente profundizo en estructuras de datos y paradigmas funcionales y lógicos.
-- 📫 ¿Charlamos? **galzeranojuan@gmail.com**
+- 🎓 I'm studying **Information Systems Engineering** at Universidad Tecnológica Nacional (UTN) and have completed **20 courses**.
+- 💼 At **PedidosYa**, I analyze staffing KPIs and use existing forecasts to determine staffing requirements. I also work with **BigQuery**, connect data sources to visualization tools, and build **BI dashboards** using JavaScript.
+- 🔎 Previously, I worked as a **UX Researcher at Data Factory**, analyzing how customers used a web product and documenting opportunities to improve it.
+- 🌐 I'm interested in **data engineering, web development, and project management**. I enjoy understanding how systems work and implementing solutions that improve and standardize workflows.
+- 🛠️ My skills include **requirements analysis, use case definition, technical documentation, and process mapping**.
+- 🧠 I'm continuing to build my knowledge of data structures, object-oriented programming, and functional and logic programming.
+- 📫 Let's connect: **galzeranojuan@gmail.com**
 
 ---
 
-### 🛠️ Mis tecnologías
+### 🧰 My Tech Stack
+
+**Languages**
 
 <p>
-  <img src="https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white" alt="BigQuery"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
-  <img src="https://img.shields.io/badge/Haskell-5e5086?style=for-the-badge&logo=haskell&logoColor=white" alt="Haskell"/>
-  <img src="https://img.shields.io/badge/Prolog-74283C?style=for-the-badge" alt="Prolog"/>
+  <img src="https://skillicons.dev/icons?i=py,js,c,cpp,haskell&amp;theme=dark" height="48" alt="Python, JavaScript, C, C++, and Haskell"/>
+  <img src="https://api.iconify.design/vscode-icons/file-type-prolog.svg" width="48" height="48" alt="Prolog" title="Prolog"/>
+</p>
+
+**Data &amp; Databases**
+
+<p>
+  <img src="https://api.iconify.design/tabler/sql.svg?color=%234C8BF5" width="48" height="48" alt="SQL" title="SQL"/>
+  <img src="https://api.iconify.design/mdi/database.svg?color=%237B8BA3" width="48" height="48" alt="Databases" title="Databases"/>
+  <img src="https://api.iconify.design/simple-icons/googlebigquery.svg?color=%234285F4" width="48" height="48" alt="BigQuery" title="BigQuery"/>
+</p>
+
+**Frontend**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react&amp;theme=dark" height="48" alt="React" title="React"/>
+</p>
+
+**Tools &amp; Platforms**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,linux,docker,gcp&amp;theme=dark" height="48" alt="Git, GitHub, Linux, Docker, and Google Cloud"/>
 </p>
 
 ---
 
-### 🌐 Dónde encontrarme
+### 🌐 Where to Find Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/juan-ignacio-galzerano/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:galzeranojuan@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-  <a href="https://github.com/JuanGalzerano"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://www.linkedin.com/in/juan-ignacio-galzerano/"><img src="https://skillicons.dev/icons?i=linkedin&amp;theme=dark" width="44" height="44" alt="LinkedIn"/></a>&nbsp;&nbsp;
+  <a href="mailto:galzeranojuan@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&amp;theme=dark" width="44" height="44" alt="Email"/></a>&nbsp;&nbsp;
+  <a href="https://github.com/JuanGalzerano"><img src="https://skillicons.dev/icons?i=github&amp;theme=dark" width="44" height="44" alt="GitHub"/></a>
 </p>
 
 ---
 
-<p align="center"><em>“La mejora continua es mejor que la perfección postergada.”</em></p>
+<p align="center"><em>“Continuous improvement is better than postponed perfection.”</em></p>
